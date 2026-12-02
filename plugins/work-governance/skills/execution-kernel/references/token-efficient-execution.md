@@ -49,6 +49,11 @@ or relevant evidence changes.
 
 ## Stage coordination at semantic boundaries
 
+Apply [Bounded SubAgent execution](subagent-execution.md) before adding or
+continuing any model-backed worker. Batching deterministic commands is not
+permission to batch-launch model workers, and a background runner does not
+remove delegation, lifecycle, or whole-task accounting obligations.
+
 Schedule Reviewer and Validator at the accepted independent boundaries: after
 an implementation slice has stable inputs, after findings are corrected, and
 before the corresponding completion claim. Do not commission them after every

@@ -1,6 +1,6 @@
 ---
 name: work-reporting
-description: Use for progress updates during sustained work, phase or agent handoffs, and completion reports that must clearly explain what changed, what was operated, what remains, what was verified, and what the user should do next.
+description: Use for progress updates during sustained work, phase or agent handoffs, and completion reports that must clearly explain what changed, what was operated, what remains, what was verified, and which user action, if any, is required.
 ---
 
 # Work Reporting
@@ -19,15 +19,9 @@ reconstructing tool output. Prefer:
 - the next action;
 - a decision, risk, or surprise that needs attention.
 
-Relate meaningful progress to the original requested result: which delivery
-gap closed, what remains, and what actual blocker determines the next action.
-Do not turn each local test, review, or commit into a completion claim or a
-request for renewed goal confirmation. Continue the authorized work while
-reporting at useful semantic boundaries.
-
-Do not emit a complete closeout after each mechanical slice. Non-blocking
-improvements and lessons may wait for the next useful checkpoint or final
-report.
+Relate meaningful progress to the requested result by stating which gap
+closed, what remains, and what action is underway or blocked. Report a
+checkpoint as progress and follow the kernel's continuation rule.
 
 When explicit decision delegation is active, report the material choices,
 semantic corrections, verification effects, and residual risks that help the
@@ -56,9 +50,9 @@ without adding a fixed resource table to every update.
 
 ## Completion Report
 
-At task completion, give a complete account in natural language. It must make
-the following discoverable, using headings or prose suited to the amount of
-work:
+Apply the [execution kernel's stopping conditions](../execution-kernel/SKILL.md)
+before giving a final response. Make the following discoverable in natural
+language, with detail proportional to the work:
 
 - the achieved result and how it serves the user's goal;
 - what was **added**, **modified**, **deleted**, and **operated**;
@@ -67,7 +61,7 @@ work:
 - risks, cleanup, surprising findings, and items worth the user's attention;
 - material delegated choices or corrections and their verified effect, when
   explicit decision delegation was active;
-- the next useful action, including any separate authority it would require.
+- the exact decision or action needed from the user, if any.
 
 Do not claim that nothing remains when a known obligation is open. Do not add a
 formulaic “no next step” statement merely to fill a field. Omit irrelevant

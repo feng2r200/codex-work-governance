@@ -13,7 +13,7 @@ and durable state enter only when they add value.
 
 Created and maintained by [feng2r200](https://github.com/feng2r200).
 
-The current semantic plugin version is `3.2.1`. Release-impacting changes to
+The current semantic plugin version is `3.3.1`. Release-impacting changes to
 Skills, plugin metadata, packaging, installation, or release workflow must bump
 the version according to compatibility impact. Build timestamps and Git commits
 are provenance only; they do not replace a semantic version bump. The CI gate
@@ -38,6 +38,11 @@ than a monolithic process engine.
 
 - **Value-driven:** no Plan, SubAgent, tool call, or review is mandatory merely
   because a task is large or important.
+- **Bounded delegation:** all model-backed workers, including CLI, SDK,
+  background, batch, and nested forms, need explicit delegation authority,
+  a finite assignment, one accountable owner, and whole-worker cost accounting.
+  Alternative tools may not bypass host restrictions; deterministic builds
+  and tests remain ordinary execution.
 - **Tool-neutral governance core:** the lifecycle and policy modules do not
   contain a state engine or require one specific CLI. When justified, optional
   deterministic adapters may ship with the Plugin; they remain isolated,
@@ -179,7 +184,7 @@ preview removal of older direct cache entries with:
 ```sh
 scripts/prune-local-plugin-cache.sh \
   --cache-root "$HOME/.codex/plugins/cache/work-governance-local/work-governance" \
-  --keep-version 3.2.1 --dry-run
+  --keep-version 3.3.1 --dry-run
 ```
 
 Review the preview and verify the retained version before separately authorizing

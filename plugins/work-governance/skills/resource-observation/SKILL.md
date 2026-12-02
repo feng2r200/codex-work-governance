@@ -39,6 +39,22 @@ budget enforcement belongs to a separately scoped enhancement after capability
 acceptance, unless it is needed now to correct an observed correctness or
 feasibility failure.
 
+## Include Every Model-Backed Execution Body
+
+Apply the execution kernel's
+[Bounded SubAgent execution](../execution-kernel/references/subagent-execution.md)
+contract to native, CLI, SDK, background, batch, and nested model workers alike.
+An explicit request to constrain delegation is current enhancement authority;
+do not defer its coordination restrictions until after capability acceptance.
+This does not authorize arbitrary numerical budgets or weaker acceptance.
+
+Count parent dispatch and supervision separately from the actual work of all
+children and descendants, including retries, replacements, failures, and
+cancelled runs. Retain source, collection time, execution identities, and
+coverage gaps. Missing child telemetry is unknown, never zero. A cheap dispatch
+receipt or small parent-only total cannot establish inexpensive delegation.
+Use existing host records rather than requiring a new instrumentation system.
+
 ## Identify The Source Of A Constraint
 
 - **Observation or estimate:** describe usage, trend, uncertainty, and possible

@@ -69,7 +69,18 @@ an upper bound, not permission to keep relying on disproven evidence.
 
 ## Independence And Output
 
-Prefer a separate context only when independence adds value. Give the reviewer
+Prefer a separate context only when independence adds value. A separate model
+reviewer is a SubAgent under the execution kernel's
+[Bounded SubAgent execution](../execution-kernel/references/subagent-execution.md)
+contract, including when launched through a CLI or background runner. Review
+value does not itself grant delegation authority. If delegation is not
+authorized or the governed route is unavailable, perform the useful local
+checks and report the independence gap; do not claim independent acceptance or
+create a hidden worker. Return a required independent gate to the user without
+blocking unrelated safe work. Do not commission a reviewer/validator fleet or
+repeat review of unchanged inputs merely to satisfy a role label.
+
+Give the reviewer
 the goal, contract, and raw artifacts rather than the implementer's intended
 answer. Treat its result as evidence for the owning agent to judge.
 

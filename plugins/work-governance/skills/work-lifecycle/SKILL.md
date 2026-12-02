@@ -12,14 +12,11 @@ themselves.
 
 ## Align Before Committing Work
 
-Before the first decision or mutation that can constrain the route, establish
-only what the current slice needs:
-
-- the intended outcome and how meaningful success or failure will be observed;
-- current evidence, separated from assumptions and unresolved choices;
-- scope, target, environment, constraints, and the actions actually authorized;
-  and
-- the smallest next slice that can produce useful evidence.
+Start from the user's complete current outcome, acceptance criteria, and
+authority, including requirements carried forward from earlier turns. Before
+committing to a route, identify the target and constraints, separate current
+evidence from assumptions, and choose the next authorized action that can
+advance the outcome. Limit investigation to what that action needs.
 
 Route each uncertainty by ownership:
 
@@ -39,7 +36,8 @@ to create a Plan or ask questions when the next slice is already clear.
 - Load `work-governance:execution-kernel` before any decision, proposal, or
   mutation that can constrain the route. It owns the refutable-route gate,
   explicit decision delegation, the working contract, final-outcome
-  continuity, and semantic review and correction. These constraints are not
+  continuity, semantic review and correction, and restrictions on every form
+  of model-backed delegation. These constraints are not
   scoped to a scenario, so do not wait for one to match before loading it.
 - Load `work-governance:goal-discovery` when the stated solution may hide an
   unresolved goal, data strategy, delivery form, material solution strategy,
@@ -70,9 +68,8 @@ to create a Plan or ask questions when the next slice is already clear.
   was designed by the same party that proposed it.
 - Load `work-governance:project-development-governance` when work continues
   across tasks, sessions, or phases and needs an entry contract, bounded
-  recovery, live-state reconciliation, or a stage baseline. A resumed session,
-  a compacted context, or a second phase of the same goal is enough; do not
-  wait for a separate enrollment step.
+  recovery, live-state reconciliation, or a stage baseline. On resume or
+  after compaction, recover only what is missing or stale for the active work.
 - Load `work-governance:project-truth-governance` when a finding would change
   how later work decides, including a corrected assumption, a measured
   constraint, or a rejected route. Deciding that it does not belong in durable

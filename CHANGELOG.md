@@ -7,6 +7,37 @@ All notable changes to Work Governance are documented here. The project follows
 
 No unreleased changes.
 
+## 3.3.1 - 2026-12-02
+
+### Fixed
+
+- Put continuation and stopping conditions at the start of the execution
+  kernel and retain unaffected requirements when the user adjusts one part.
+- Continue authorized work around a blocked action and follow running
+  operations through result verification.
+- Tie progress and final reporting to the requested acceptance conditions.
+  Resume or recover only the context needed for active work.
+
+## 3.3.0 - 2026-11-15
+
+### Added
+
+- A tool-neutral delegation contract covering every model-backed worker,
+  including native, CLI, SDK, background, batch, council, and nested execution.
+- Guidance and examples for distinguishing development delegation from
+  authorized product-model tests and deterministic work.
+
+### Changed
+
+- Require explicit delegation authority, bounded assignments, exclusive owners,
+  controlled lifecycle and follow-up admission; prohibit alternate-route bypass,
+  unauthorized recursive delegation, duplicate executors, unchanged polling,
+  and repeated cold starts that reset apparent scope or cost.
+- Account for parent coordination and all derived execution cost separately;
+  preserve deterministic execution, accepted quality, and honest telemetry gaps.
+- Apply these constraints to independent review and resource-saving work now,
+  rather than deferring an explicitly requested delegation restriction.
+
 ## 3.2.1 - 2026-11-07
 
 ### Fixed

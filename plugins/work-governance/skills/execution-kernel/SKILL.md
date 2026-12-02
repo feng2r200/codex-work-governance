@@ -8,6 +8,25 @@ description: Use before any decision, proposal, or change that can constrain the
 These constraints apply to every work request. They are not selected by
 scenario and they do not replace the scenario modules the router loads.
 
+## Continue To The Requested Result
+
+Keep the complete requested outcome, acceptance criteria, and authority in
+view. Apply later user instructions to what they change and carry forward the
+rest of the active work. A checkpoint satisfies only the requirement and
+environment its evidence actually covers.
+
+After a checkpoint or a failure, choose the next authorized action that can
+close a remaining acceptance gap or determine what blocks it. A missing
+prerequisite, user decision, or permission holds only the dependent work.
+Continue independent work and follow already-started operations through
+waiting and readback while their outcome can still be obtained.
+
+Before ending the turn, compare every still-applicable requirement with the
+evidence. End when the requested result is verified, the user-set stopping
+point is reached, or concrete blockers leave no useful authorized action.
+Carry open requirements and the evidence needed to resume with any blocked
+closeout. Otherwise take the next action in the current turn.
+
 ## Make A Proposed Route Refutable Before Executing It
 
 A route that cannot be shown wrong cannot be shown right. Before executing a
@@ -81,9 +100,9 @@ real one different.
 
 When a premise falls, withdraw the parts that depend on it and say which prior
 conclusion is withdrawn, with the same prominence it was first stated. Do not
-attach a fallback to a refuted part or keep it in a weakened form. When the
-falling premise changes the direction rather than one step, stop and re-derive
-the route instead of continuing through the remaining parts.
+attach a fallback to a refuted part or keep it in a weakened form. If the
+falling premise changes the direction, re-derive the route for the affected
+work before resuming it.
 
 Record the refutations beside the confirmations. A retired route that stays
 recorded is not paid for twice; an unrecorded one returns as the same proposal.
@@ -126,6 +145,34 @@ preconditions are already unambiguous and verified.
 Record the operative decision, its evidence and rationale, and its material
 impact when continuity requires it. Do not record hidden reasoning or a
 step-by-step chain of thought.
+
+## Govern Every Model-Backed Delegate
+
+A SubAgent is any separately executing model-backed worker doing part of this
+agent's task, regardless of its name, tool, process, session, or transport.
+This includes native delegates, CLI or SDK workers, shell scripts, background
+jobs, batch or workflow workers, advisor councils, and their descendants.
+Ordinary deterministic builds, tests, searches, and data scripts are not
+SubAgents unless they launch model-backed work on the agent's behalf.
+
+Direct execution is the default. Require the user's explicit authorization for
+delegation in the current task or applicable governing instructions; general
+permission to finish, continue autonomously, or decide implementation details
+is not delegation authority. Authorization for one bounded review or worker
+does not authorize a delegation tree or additional workstreams.
+
+Before any launch, resume, retry, replacement, or scheduled model-backed work,
+apply [Bounded SubAgent execution](references/subagent-execution.md). A missing
+facility is not permission to create an alternative; an explicitly authorized
+alternative still must meet the same control obligations. Never use a shell,
+CLI, SDK, background runner, or another identity to bypass a disabled, denied,
+or restricted delegation facility. If the authorized route cannot meet its
+control obligations, keep the work with the parent or return the actual
+delegation choice to the user; never create a hidden route.
+
+These restrictions apply immediately to coordination, not only after capability
+acceptance. They do not authorize weakening required evidence or validation,
+and they do not invent a universal Token budget.
 
 ## Working Contract
 
@@ -209,13 +256,7 @@ reference, and stages coordination at semantic boundaries. It never weakens
 the accepted validation matrix, independent review, raw evidence, UI coverage,
 model capability, reasoning, or failure visibility.
 
-## Keep The Final Outcome Moving
-
-Keep the complete requested outcome, latest user corrections, acceptance,
-achieved results, remaining gaps, and actual blockers recoverable throughout
-the work. A subtask, repair, test, review, commit, or handoff serves that outcome;
-finishing one does not redefine completion. Select the next action by the
-delivery gap it can close, without making a repeated status ritual mandatory.
+## Reassess Discoveries And Repeated Failure
 
 Classify a discovery before expanding work. Resolve defects that block
 correctness, safety, or the agreed acceptance. Preserve other useful findings
@@ -231,12 +272,6 @@ method, and the route before repeating the activity. Check the actual failing
 input, contract, environment, and observed effect. Choose an authorized repair,
 replacement, or execution order that advances the complete outcome; do not
 invent a fixed retry count or treat an obsolete validator as product truth.
-
-A passing local check proves its specific repair. Continue the original task
-through the next necessary authorized action and the actual required result.
-Stop at the user's explicit frontier, a real authority boundary, or a blocker
-that prevents further useful work. Report progress by results and gaps closed;
-do not ask the user to restate the goal after each local success.
 
 ## Semantic Review And Correction
 
